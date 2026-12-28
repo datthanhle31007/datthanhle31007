@@ -6,11 +6,11 @@
   }
 
 </style>
-<rect x="0.5" y="0.5" width="1279" height="67" rx="14" fill="#0B111B" stroke="#1E2D42"/>
+<rect x="0.5" y="0.5" width="1279" height="67" rx="14" fill="#0F0A16" stroke="#2B1B3F"/>
 
-  <rect x="32" y="26" width="16" height="16" rx="3" fill="#66BFFF"/>
-  <rect x="52" y="26" width="16" height="16" rx="3" fill="#1856A3"/>
-  <text x="82" y="40" fill="#F1F5F9" font-size="16" font-weight="700">FEATURED RESEARCH &amp; REPOSITORIES</text>
-  <text x="1248" y="40" text-anchor="end" fill="#94A3B8" font-size="13">click any card to open</text>
+  <rect x="32" y="26" width="16" height="16" rx="3" fill="#F472B6"/>
+  <rect x="52" y="26" width="16" height="16" rx="3" fill="#7E22CE"/>
+  <text x="82" y="40" fill="#F8F2FF" font-size="16" font-weight="700">FEATURED RESEARCH &amp; REPOSITORIES</text>
+  <text x="1248" y="40" text-anchor="end" fill="#A794BD" font-size="13">click any card to open</text>
   
 </svg>

@@ -9,17 +9,17 @@
   .bar { animation:bar 12s ease-in-out infinite; }
   
 </style>
-<rect x="0.5" y="0.5" width="629" height="165" rx="14" fill="#0B111B" stroke="#1E2D42"/>
+<rect x="0.5" y="0.5" width="629" height="165" rx="14" fill="#0F0A16" stroke="#2B1B3F"/>
 
-  <rect class="bar" x="28" y="24" width="44" height="5" rx="2.5" fill="#66BFFF" style="animation-delay:1.05s"/>
-  <text x="28" y="56" fill="#F1F5F9" font-size="20" font-weight="700">MARL-Bench</text>
-  <text x="28" y="84" fill="#94A3B8" font-size="13.5">Reproducible multi-seed benchmark suite comparing MAPPO,</text>
-  <text x="28" y="104" fill="#94A3B8" font-size="13.5">HAPPO, MAT, and DiscoRL policies.</text>
+  <rect class="bar" x="28" y="24" width="44" height="5" rx="2.5" fill="#F472B6" style="animation-delay:1.05s"/>
+  <text x="28" y="56" fill="#F8F2FF" font-size="20" font-weight="700">MARL-Bench</text>
+  <text x="28" y="84" fill="#A794BD" font-size="13.5">Reproducible multi-seed benchmark suite comparing MAPPO,</text>
+  <text x="28" y="104" fill="#A794BD" font-size="13.5">HAPPO, MAT, and DiscoRL policies.</text>
   <circle cx="35" cy="132" r="6" fill="#3572A5"/>
-  <text x="48" y="137" fill="#F1F5F9" font-size="13" font-weight="600">Python</text>
-  <rect x="140" y="120" width="84" height="24" rx="5" fill="#14273E"/>
-    <text x="182" y="136" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="600">PyTorch</text><rect x="234" y="120" width="84" height="24" rx="5" fill="#14273E"/>
-    <text x="276" y="136" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="600">JAX</text><rect x="328" y="120" width="84" height="24" rx="5" fill="#14273E"/>
-    <text x="370" y="136" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="600">CTDE</text>
+  <text x="48" y="137" fill="#F8F2FF" font-size="13" font-weight="600">Python</text>
+  <rect x="140" y="120" width="84" height="24" rx="5" fill="#2A153F"/>
+    <text x="182" y="136" text-anchor="middle" fill="#E879F9" font-size="12" font-weight="600">PyTorch</text><rect x="234" y="120" width="84" height="24" rx="5" fill="#2A153F"/>
+    <text x="276" y="136" text-anchor="middle" fill="#E879F9" font-size="12" font-weight="600">JAX</text><rect x="328" y="120" width="84" height="24" rx="5" fill="#2A153F"/>
+    <text x="370" y="136" text-anchor="middle" fill="#E879F9" font-size="12" font-weight="600">CTDE</text>
   
 </svg>

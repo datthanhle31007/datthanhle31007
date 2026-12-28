@@ -9,15 +9,15 @@
   .btn { animation:pulse 11s ease-in-out infinite; }
   
 </style>
-<rect x="0.5" y="0.5" width="299" height="69" rx="14" fill="#F6F9FC" stroke="#D4E1EE"/>
+<rect x="0.5" y="0.5" width="299" height="69" rx="14" fill="#FAF6FD" stroke="#E5D4F3"/>
 
   <g class="btn" style="animation-delay:0.25s">
-    <rect x="16" y="16" width="38" height="38" rx="8" fill="#DCEBFA"/>
-    <g transform="translate(23, 23) scale(1)" fill="#0969DA" color="#0969DA">
+    <rect x="16" y="16" width="38" height="38" rx="8" fill="#F3E8FF"/>
+    <g transform="translate(23, 23) scale(1)" fill="#9333EA" color="#9333EA">
       <path d="M5 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7 7l10 10m0-10L7 17" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/>
     </g>
-    <text x="68" y="41" fill="#0F172A" font-size="16" font-weight="700">SHA-MAPPO</text>
-    <text x="276" y="41" text-anchor="end" fill="#475569" font-size="16">↗</text>
+    <text x="68" y="41" fill="#1B1026" font-size="16" font-weight="700">SHA-MAPPO</text>
+    <text x="276" y="41" text-anchor="end" fill="#645075" font-size="16">↗</text>
   </g>
   
 </svg>

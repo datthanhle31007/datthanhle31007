@@ -11,34 +11,34 @@
   .row { animation:rowIn 12s ease-in-out infinite; }
   
 </style>
-<rect x="0.5" y="0.5" width="1279" height="249" rx="14" fill="#F6F9FC" stroke="#D4E1EE"/>
+<rect x="0.5" y="0.5" width="1279" height="249" rx="14" fill="#FAF6FD" stroke="#E5D4F3"/>
 
-  <text x="36" y="42" fill="#475569" font-size="14" font-weight="700">$ git log --graph --oneline --decorate</text>
-  <line class="branch" x1="50" y1="82" x2="50" y2="218" stroke="#64B0F8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="36" y="42" fill="#645075" font-size="14" font-weight="700">$ git log --graph --oneline --decorate</text>
+  <line class="branch" x1="50" y1="82" x2="50" y2="218" stroke="#C084FC" stroke-width="2.5" stroke-linecap="round"/>
   
     <g class="row" style="animation-delay:0.30s">
-      <rect x="44" y="72" width="12" height="12" rx="2.5" fill="#0A4BA8"/>
-      <text x="76" y="84" fill="#0969DA" font-size="15" font-weight="700">927bd1c</text>
-      <text x="158" y="84" fill="#0F172A" font-size="15">building SHA-MAPPO for heterogeneous UAV-UGV encirclement<tspan fill="#0969DA" font-weight="700"> (HEAD -&gt; main)</tspan></text>
-      <text x="1236" y="84" text-anchor="end" fill="#475569" font-size="14">today</text>
+      <rect x="44" y="72" width="12" height="12" rx="2.5" fill="#701A75"/>
+      <text x="76" y="84" fill="#9333EA" font-size="15" font-weight="700">927bd1c</text>
+      <text x="158" y="84" fill="#1B1026" font-size="15">building SHA-MAPPO for heterogeneous UAV-UGV encirclement<tspan fill="#9333EA" font-weight="700"> (HEAD -&gt; main)</tspan></text>
+      <text x="1236" y="84" text-anchor="end" fill="#645075" font-size="14">today</text>
     </g>
     <g class="row" style="animation-delay:0.75s">
-      <rect x="44" y="116" width="12" height="12" rx="2.5" fill="#1D78E8"/>
-      <text x="76" y="128" fill="#0969DA" font-size="15" font-weight="700">71451f4</text>
-      <text x="158" y="128" fill="#0F172A" font-size="15">integrating ROSMASTER X3 &amp; ArduPilot F450 into MuJoCo twin</text>
-      <text x="1236" y="128" text-anchor="end" fill="#475569" font-size="14">this week</text>
+      <rect x="44" y="116" width="12" height="12" rx="2.5" fill="#A21CAF"/>
+      <text x="76" y="128" fill="#9333EA" font-size="15" font-weight="700">71451f4</text>
+      <text x="158" y="128" fill="#1B1026" font-size="15">integrating ROSMASTER X3 &amp; ArduPilot F450 into MuJoCo twin</text>
+      <text x="1236" y="128" text-anchor="end" fill="#645075" font-size="14">this week</text>
     </g>
     <g class="row" style="animation-delay:1.20s">
-      <rect x="44" y="160" width="12" height="12" rx="2.5" fill="#1D78E8"/>
-      <text x="76" y="172" fill="#0969DA" font-size="15" font-weight="700">91e45a5</text>
-      <text x="158" y="172" fill="#0F172A" font-size="15">benchmarked MAPPO, HAPPO &amp; MAT in cluttered 3D arenas</text>
-      <text x="1236" y="172" text-anchor="end" fill="#475569" font-size="14">last month</text>
+      <rect x="44" y="160" width="12" height="12" rx="2.5" fill="#A21CAF"/>
+      <text x="76" y="172" fill="#9333EA" font-size="15" font-weight="700">91e45a5</text>
+      <text x="158" y="172" fill="#1B1026" font-size="15">benchmarked MAPPO, HAPPO &amp; MAT in cluttered 3D arenas</text>
+      <text x="1236" y="172" text-anchor="end" fill="#645075" font-size="14">last month</text>
     </g>
     <g class="row" style="animation-delay:1.65s">
-      <rect x="44" y="204" width="12" height="12" rx="2.5" fill="#1D78E8"/>
-      <text x="76" y="216" fill="#0969DA" font-size="15" font-weight="700">4434bb7</text>
-      <text x="158" y="216" fill="#0F172A" font-size="15">started Master's research in multi-agent RL &amp; swarm robotics</text>
-      <text x="1236" y="216" text-anchor="end" fill="#475569" font-size="14">2024</text>
+      <rect x="44" y="204" width="12" height="12" rx="2.5" fill="#A21CAF"/>
+      <text x="76" y="216" fill="#9333EA" font-size="15" font-weight="700">4434bb7</text>
+      <text x="158" y="216" fill="#1B1026" font-size="15">started Master's research in multi-agent RL &amp; swarm robotics</text>
+      <text x="1236" y="216" text-anchor="end" fill="#645075" font-size="14">2024</text>
     </g>
   
 </svg>

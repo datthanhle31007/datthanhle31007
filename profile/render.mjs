@@ -11,35 +11,35 @@ const gh = hasReal ? JSON.parse(fs.readFileSync(dataPath, "utf8")) : makeSampleD
 
 const FONT = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace";
 
-// Academic Research Blue palette (light & dark)
+// Tech Violet-Magenta palette (light & dark)
 const THEMES = {
   light: {
-    card: "#F6F9FC",
-    border: "#D4E1EE",
-    text: "#0F172A",
-    sub: "#475569",
-    tile: "#EDF3FA",
-    // 5 contribution levels (empty -> full)
-    sq: ["#E6EEF6", "#B6D8FA", "#64B0F8", "#1D78E8", "#0A4BA8"],
+    card: "#FAF6FD",
+    border: "#E5D4F3",
+    text: "#1B1026",
+    sub: "#645075",
+    tile: "#F2E9FA",
+    // 5 contribution levels (empty -> full: lavender -> violet -> magenta)
+    sq: ["#EFE5F8", "#D8B4FE", "#C084FC", "#A21CAF", "#701A75"],
     // 7 shades for 40x40 portrait mosaic (empty bg -> darkest feature)
-    face: ["#E6EEF6", "#D2E5FA", "#A2CCF8", "#6AAEF4", "#3286E8", "#145CC0", "#0A337A"],
-    accent: "#0969DA",
-    accentSoft: "#DCEBFA",
-    highlight: "#0284C7"
+    face: ["#EFE5F8", "#E9D5FF", "#D8B4FE", "#C084FC", "#A855F7", "#86198F", "#4A044E"],
+    accent: "#9333EA",
+    accentSoft: "#F3E8FF",
+    highlight: "#EC4899"
   },
   dark: {
-    card: "#0B111B",
-    border: "#1E2D42",
-    text: "#F1F5F9",
-    sub: "#94A3B8",
-    tile: "#121C2B",
-    // 5 contribution levels (empty -> full)
-    sq: ["#162030", "#12345C", "#1856A3", "#2B85F0", "#66BFFF"],
-    // 7 shades for 40x40 portrait mosaic (flipped: empty dark bg -> brightest highlights)
-    face: ["#162030", "#152B49", "#18427A", "#1E62B5", "#2E8AF2", "#65B8FF", "#B8E1FF"],
-    accent: "#38BDF8",
-    accentSoft: "#14273E",
-    highlight: "#7DD3FC"
+    card: "#0F0A16",
+    border: "#2B1B3F",
+    text: "#F8F2FF",
+    sub: "#A794BD",
+    tile: "#170F23",
+    // 5 contribution levels (empty -> full: deep plum -> purple -> tech magenta-pink)
+    sq: ["#1D142B", "#4C1D75", "#7E22CE", "#D946EF", "#F472B6"],
+    // 7 shades for 40x40 portrait mosaic (flipped: empty dark bg -> brightest tech pink-lavender)
+    face: ["#1D142B", "#341752", "#581C87", "#86198F", "#C026D3", "#EC4899", "#FBCFE8"],
+    accent: "#E879F9",
+    accentSoft: "#2A153F",
+    highlight: "#F472B6"
   }
 };
 
