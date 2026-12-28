@@ -579,11 +579,12 @@ function renderFooter(t) {
   return wrapSvg(1280, 90, t, style, body);
 }
 
+const CACHE_BUST = "v=violet1";
 function pictureTag(name, alt, width) {
   return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg">
-  <img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg" width="${width}">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg?${CACHE_BUST}">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg?${CACHE_BUST}">
+  <img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg?${CACHE_BUST}" width="${width}">
 </picture>`;
 }
 
