@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="166" viewBox="0 0 630 166" role="img">
+<style>
+  text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+
+  @keyframes bar { 0%,8%{width:0} 22%,86%{width:44px} 96%,100%{width:0} }
+  .bar { animation:bar 12s ease-in-out infinite; }
+  
+</style>
+<rect x="0.5" y="0.5" width="629" height="165" rx="14" fill="#F6F9FC" stroke="#D4E1EE"/>
+
+  <rect class="bar" x="28" y="24" width="44" height="5" rx="2.5" fill="#0A4BA8" style="animation-delay:0.00s"/>
+  <text x="28" y="56" fill="#0F172A" font-size="20" font-weight="700">SHA-MAPPO</text>
+  <text x="28" y="84" fill="#475569" font-size="13.5">CTDE multi-agent RL for heterogeneous UAV-UGV target with</text>
+  <text x="28" y="104" fill="#475569" font-size="13.5">encirclement MuJoCo mixed-reality twin.</text>
+  <circle cx="35" cy="132" r="6" fill="#3572A5"/>
+  <text x="48" y="137" fill="#0F172A" font-size="13" font-weight="600">Python</text>
+  <rect x="140" y="120" width="84" height="24" rx="5" fill="#DCEBFA"/>
+    <text x="182" y="136" text-anchor="middle" fill="#0969DA" font-size="12" font-weight="600">MARL</text><rect x="234" y="120" width="84" height="24" rx="5" fill="#DCEBFA"/>
+    <text x="276" y="136" text-anchor="middle" fill="#0969DA" font-size="12" font-weight="600">UAV-UGV</text><rect x="328" y="120" width="84" height="24" rx="5" fill="#DCEBFA"/>
+    <text x="370" y="136" text-anchor="middle" fill="#0969DA" font-size="12" font-weight="600">MuJoCo</text>
+  
+</svg>

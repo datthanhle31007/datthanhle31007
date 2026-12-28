@@ -1,0 +1,26 @@
+{
+  "name": "datthanhle31007",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/datthanhle31007/datthanhle31007.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/datthanhle31007/datthanhle31007/issues"
+  },
+  "homepage": "https://github.com/datthanhle31007/datthanhle31007#readme",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.42.0"
+  }
+}

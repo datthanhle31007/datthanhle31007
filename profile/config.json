@@ -1,0 +1,72 @@
+{
+  "username": "datthanhle31007",
+  "headerName": "DAT LE",
+  "fullName": "Thanh Dat-Le",
+  "role": "Master's Student · MARL & Heterogeneous UAV-UGV Swarms",
+  "location": "Chengdu, China",
+  "avatar": "profile/avatar.png",
+  "about": [
+    { "msg": "building SHA-MAPPO for heterogeneous UAV-UGV encirclement", "date": "today" },
+    { "msg": "integrating ROSMASTER X3 & ArduPilot F450 into MuJoCo twin", "date": "this week" },
+    { "msg": "benchmarked MAPPO, HAPPO & MAT in cluttered 3D arenas", "date": "last month" },
+    { "msg": "started Master's research in multi-agent RL & swarm robotics", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "PyTorch", "icon": "siPytorch" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "JAX", "icon": "siGoogle" },
+    { "name": "NumPy", "icon": "siNumpy" },
+    { "name": "MuJoCo", "icon": "custom:mujoco" },
+    { "name": "ROS", "icon": "siRos" },
+    { "name": "ArduPilot", "icon": "custom:uav" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "NVIDIA", "icon": "siNvidia" },
+    { "name": "ESP32", "icon": "siEspressif" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Jupyter", "icon": "siJupyter" },
+    { "name": "LaTeX", "icon": "siLatex" }
+  ],
+  "projects": [
+    {
+      "name": "SHA-MAPPO",
+      "url": "https://github.com/datthanhle31007/SHA-MAPPO",
+      "description": "CTDE multi-agent RL for heterogeneous UAV-UGV target encirclement with MuJoCo mixed-reality twin.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["MARL", "UAV-UGV", "MuJoCo"]
+    },
+    {
+      "name": "ROSMASTER-HIL",
+      "url": "https://github.com/datthanhle31007",
+      "description": "RPLIDAR ICP localization and 20 Hz closed-loop digital-twin control on Jetson ROSMASTER X3.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["ROS", "LiDAR", "Sim2Real"]
+    },
+    {
+      "name": "F450-MAVLink",
+      "url": "https://github.com/datthanhle31007",
+      "description": "Offboard MAVLink guidance and ESP32 wireless telemetry bridge for ArduPilot F450 quadrotors.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["ArduPilot", "MAVLink", "ESP32"]
+    },
+    {
+      "name": "MARL-Bench",
+      "url": "https://github.com/datthanhle31007",
+      "description": "Reproducible multi-seed benchmark suite comparing MAPPO, HAPPO, MAT, and DiscoRL policies.",
+      "language": "Python",
+      "langColor": "#3572A5",
+      "tags": ["PyTorch", "JAX", "CTDE"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/datthanhle31007", "icon": "siGithub" },
+    { "label": "SHA-MAPPO", "url": "https://github.com/datthanhle31007/SHA-MAPPO", "icon": "custom:uav" },
+    { "label": "Repositories", "url": "https://github.com/datthanhle31007?tab=repositories", "icon": "siGit" },
+    { "label": "Profile Repo", "url": "https://github.com/datthanhle31007/datthanhle31007", "icon": "siPython" }
+  ]
+}

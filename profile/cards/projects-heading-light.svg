@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="68" viewBox="0 0 1280 68" role="img">
+<style>
+  text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+
+</style>
+<rect x="0.5" y="0.5" width="1279" height="67" rx="14" fill="#F6F9FC" stroke="#D4E1EE"/>
+
+  <rect x="32" y="26" width="16" height="16" rx="3" fill="#0A4BA8"/>
+  <rect x="52" y="26" width="16" height="16" rx="3" fill="#64B0F8"/>
+  <text x="82" y="40" fill="#0F172A" font-size="16" font-weight="700">FEATURED RESEARCH &amp; REPOSITORIES</text>
+  <text x="1248" y="40" text-anchor="end" fill="#475569" font-size="13">click any card to open</text>
+  
+</svg>

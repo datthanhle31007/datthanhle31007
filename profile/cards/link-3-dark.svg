@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="70" viewBox="0 0 300 70" role="img">
+<style>
+  text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; opacity: 1 !important; transform: none !important; }
+  }
+
+  @keyframes pulse { 0%,10%{opacity:.55} 24%,86%{opacity:1} 96%,100%{opacity:.55} }
+  .btn { animation:pulse 11s ease-in-out infinite; }
+  
+</style>
+<rect x="0.5" y="0.5" width="299" height="69" rx="14" fill="#0B111B" stroke="#1E2D42"/>
+
+  <g class="btn" style="animation-delay:0.50s">
+    <rect x="16" y="16" width="38" height="38" rx="8" fill="#14273E"/>
+    <g transform="translate(23, 23) scale(1)" fill="#38BDF8" color="#38BDF8">
+      <path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/>
+    </g>
+    <text x="68" y="41" fill="#F1F5F9" font-size="16" font-weight="700">Repositories</text>
+    <text x="276" y="41" text-anchor="end" fill="#94A3B8" font-size="16">↗</text>
+  </g>
+  
+</svg>

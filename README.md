@@ -1,54 +1,93 @@
 <div align="center">
 
-# Thanh Dat-Le
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img alt="Thanh Dat-Le — Master's Student · MARL &amp; Heterogeneous UAV-UGV Swarms" src="profile/cards/header-dark.svg" width="100%">
+</picture>
 
-**Master's Student & Researcher in Multi-Agent Reinforcement Learning (MARL)**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
+  <img alt="About — git log" src="profile/cards/about-dark.svg" width="100%">
+</picture>
 
-*Heterogeneous UAV–UGV Swarms · Cooperative Encirclement · Sim-to-Real Robotics*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
+  <img alt="Technical Stack" src="profile/cards/stack-dark.svg" width="100%">
+</picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-datthanhle31007-181717?style=flat-square&logo=github)](https://github.com/datthanhle31007)
-[![Research](https://img.shields.io/badge/Focus-MARL%20%7C%20Swarm%20Robotics-0A66C2?style=flat-square)](https://github.com/datthanhle31007)
-[![Status](https://img.shields.io/badge/Position-Master%20Student-2E7D32?style=flat-square)](https://github.com/datthanhle31007)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
+  <img alt="GitHub Statistics" src="profile/cards/stats-dark.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
+  <img alt="Top Languages" src="profile/cards/languages-dark.svg" width="49%">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
+  <img alt="Contribution Calendar &amp; Streak" src="profile/cards/streak-dark.svg" width="100%">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg">
+  <img alt="Featured Research &amp; Repositories" src="profile/cards/projects-heading-dark.svg" width="100%">
+</picture>
 
-### Research Interests
+<a href="https://github.com/datthanhle31007/SHA-MAPPO"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
+  <img alt="SHA-MAPPO" src="profile/cards/project-1-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/datthanhle31007"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
+  <img alt="ROSMASTER-HIL" src="profile/cards/project-2-dark.svg" width="49%">
+</picture></a>
 
-- **Multi-Agent Reinforcement Learning (MARL):** Centralized Training with Decentralized Execution (CTDE), MAPPO / HAPPO / MAT, policy generalization under partial observability.
-- **Heterogeneous Multi-Robot Systems:** Cooperative pursuit–evasion and target encirclement with mixed **UAV–UGV** teams.
-- **Sim-to-Real & Mixed-Reality Validation:** MuJoCo physics-based digital twins, hardware-in-the-loop (HIL) testing with **ROSMASTER X3 (Jetson + RPLIDAR)** and **ArduPilot/PX4 UAVs**.
+<a href="https://github.com/datthanhle31007"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
+  <img alt="F450-MAVLink" src="profile/cards/project-3-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/datthanhle31007"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
+  <img alt="MARL-Bench" src="profile/cards/project-4-dark.svg" width="49%">
+</picture></a>
 
----
+<a href="https://github.com/datthanhle31007"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
+  <img alt="GitHub" src="profile/cards/link-1-dark.svg" width="23%">
+</picture></a>
+<a href="https://github.com/datthanhle31007/SHA-MAPPO"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
+  <img alt="SHA-MAPPO" src="profile/cards/link-2-dark.svg" width="23%">
+</picture></a>
+<a href="https://github.com/datthanhle31007?tab=repositories"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
+  <img alt="Repositories" src="profile/cards/link-3-dark.svg" width="23%">
+</picture></a>
+<a href="https://github.com/datthanhle31007/datthanhle31007"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
+  <img alt="Profile Repo" src="profile/cards/link-4-dark.svg" width="23%">
+</picture></a>
 
-### Featured Research
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg">
+  <img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-dark.svg" width="100%">
+</picture>
 
-| Project | Domain | Highlights |
-| :--- | :--- | :--- |
-| **SHA-MAPPO** *(Private / In Progress)* | Heterogeneous UAV–UGV Encirclement | CTDE MARL for cooperative target encirclement in cluttered environments with MuJoCo digital-twin & real-robot mixed-reality validation. |
-
----
-
-### Technical Stack
-
-**RL & Deep Learning**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![JAX](https://img.shields.io/badge/JAX-0064B0?style=flat-square&logo=google&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Robotics, Simulation & Hardware**  
-![MuJoCo](https://img.shields.io/badge/MuJoCo-1B1F23?style=flat-square)
-![ROS](https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white)
-![ArduPilot](https://img.shields.io/badge/ArduPilot%20%2F%20MAVLink-F39C12?style=flat-square)
-![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=datthanhle31007&show_icons=true&hide_border=true&title_color=0A66C2&icon_color=0A66C2&text_color=475569&bg_color=00000000" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=datthanhle31007&layout=compact&hide_border=true&title_color=0A66C2&text_color=475569&bg_color=00000000" alt="Top Languages" />
 </div>
